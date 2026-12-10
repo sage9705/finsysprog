@@ -10,7 +10,7 @@ g++ -std=c++20 -Wall -Wextra -Wpedantic -g \
 ./example
 ```
 
-Replace `EXAMPLE.cpp` with the filename you want to run, in this case hello.cpp.
+Replace `EXAMPLE.cpp` with the filename you want to run, in this case hello.cpp or simple_total.cpp.
 
 You can also use Clang by replacing `g++` with `clang++`.
 

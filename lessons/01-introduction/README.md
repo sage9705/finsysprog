@@ -261,11 +261,21 @@ These questions become increasingly important as programs become more complicate
 - **Confusing compiling with running:** Compiling creates the executable; running starts it.
 - **Assuming that a program is correct because it runs:** A program can run successfully and still calculate the wrong result.
 
-## 12. Exercises
+
+## 12. Further Reading
+
+- **Programs & abstraction:** [0.2 — Introduction to programs and programming languages](https://www.learncpp.com/cpp-tutorial/introduction-to-programming-languages/)
+- **Compilation & linking:** [0.5 — Introduction to the compiler, linker, and libraries](https://www.learncpp.com/cpp-tutorial/introduction-to-the-compiler-linker-and-libraries/)
+- **First build & run:** [0.7 — Compiling your first program](https://www.learncpp.com/cpp-tutorial/compiling-your-first-program/)
+- **C++20 standard flag:** [0.12 — Configuring your compiler: Choosing a language standard](https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-choosing-a-language-standard/)
+- **Statements & `main()`:** [1.1 — Statements and the structure of a program](https://www.learncpp.com/cpp-tutorial/statements-and-the-structure-of-a-program/)
+- **Variables & values:** [1.4 — Variable assignment and initialization](https://www.learncpp.com/cpp-tutorial/variable-assignment-and-initialization/)
+
+## 13. Exercises
 
 Complete the exercises in `exercises/README.md`. Try them before looking at `solutions/README.md`.
 
-## 13. Key takeaways
+## 14. Key takeaways
 
 - A program is a set of instructions a computer can execute.
 - Programming means expressing a problem as precise instructions.
@@ -274,6 +284,6 @@ Complete the exercises in `exercises/README.md`. Try them before looking at `sol
 - A program that runs is not automatically a correct program.
 - Financial software needs careful handling of information and operations.
 
-## 14. What's next?
+## 15. What's next?
 
 In the next lesson, we will look at how computers represent numbers. This matters because computers do not store numbers in the same way that people write them on paper.

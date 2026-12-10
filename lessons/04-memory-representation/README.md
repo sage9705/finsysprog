@@ -119,30 +119,7 @@ Here is what each piece does:
 - `balance_ptr` has type `int*` (pointer to `int`) and stores that address.
 - `*balance_ptr` uses the **dereference operator** (`*`) to access the `int` object at that address (`1250`).
 
-```svg
-<svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" viewBox="0 0 620 190" width="100%" role="img" aria-label="Diagram showing pointer variable balance_ptr storing the memory address of balance_pesewas which holds value 1250">
-  <defs>
-    <marker id="ptr-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
-    </marker>
-  </defs>
-
-  <rect x="24" y="28" width="220" height="130" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.5" />
-  <text x="134" y="54" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">balance_ptr (int*)</text>
-  <text x="134" y="82" font-size="13" text-anchor="middle" fill="currentColor">Stored value: address</text>
-  <text x="134" y="104" font-size="13" text-anchor="middle" fill="currentColor">of balance_pesewas</text>
-  <text x="134" y="136" font-size="12" text-anchor="middle" fill="currentColor">*balance_ptr reads 1250</text>
-
-  <rect x="366" y="28" width="230" height="130" rx="8" fill="var(--accent)" fill-opacity="0.12" stroke="currentColor" stroke-width="1.5" />
-  <text x="481" y="54" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">balance_pesewas (int)</text>
-  <text x="481" y="84" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">Stored value: 1250</text>
-  <text x="481" y="114" font-size="12" text-anchor="middle" fill="currentColor">Lives at &balance_pesewas</text>
-  <text x="481" y="136" font-size="12" text-anchor="middle" fill="currentColor">Occupies sizeof(int) bytes</text>
-
-  <line x1="244" y1="93" x2="362" y2="93" stroke="currentColor" stroke-width="1.6" fill="none" marker-end="url(#ptr-arrow)" />
-  <text x="303" y="80" font-size="12" text-anchor="middle" fill="currentColor">points to</text>
-</svg>
-```
+![Diagram showing pointer variable balance_ptr storing the memory address of balance_pesewas which holds value 1250](assets/pointer_diagram.svg)
 
 Pointers are useful, but they require care. You should only dereference a pointer when it points to a live, valid object of the matching type.
 
